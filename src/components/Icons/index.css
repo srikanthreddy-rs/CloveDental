@@ -1,0 +1,50 @@
+.stats-wrapper {
+  overflow: hidden;
+  width: 100%;
+  background: #f9f9f9;
+  padding: 1rem 0;
+}
+
+.stats-container {
+  display: flex;
+  gap: 2rem;
+  animation: scroll 20s linear infinite;
+}
+
+.stat-item {
+  display: flex;
+  align-items: center;
+  min-width: 180px;
+  background: #fff;
+  border-radius: 10px;
+  padding: 1rem;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  flex-shrink: 0;
+}
+
+.stat-icon {
+  font-size: 2rem;
+  margin-right: 0.75rem;
+  color: #6a59ff;
+}
+
+.stat-info {
+  display: flex;
+  flex-direction: column;
+}
+
+.stat-value {
+  font-weight: bold;
+  font-size: 1.2rem;
+}
+
+.stat-label {
+  font-size: 0.9rem;
+  opacity: 0.7;
+}
+
+/* Smooth infinite horizontal scroll */
+@keyframes scroll {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}

@@ -1,0 +1,167 @@
+.dental-root-container {
+  padding: 2rem;
+  background-color: #f5f5f5;
+  font-family: 'Roboto', sans-serif;
+}
+
+.dental-root-title {
+  text-align: center;
+  font-size: 2rem;
+  color: #3d3d3d;
+  margin-bottom: 0.5rem;
+}
+
+.dental-root-description {
+  text-align: center;
+  font-size: 1rem;
+  color: #555;
+  margin-bottom: 2rem;
+}
+
+.dental-root-cards-container {
+  display: flex;
+  justify-content: space-between;
+  gap: 2rem;
+  flex-wrap: wrap;
+}
+
+.dental-root-card {
+  display: flex;
+  flex: 1;
+  min-width: 300px;
+  background-color: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.dental-root-card-button{
+    padding: 10px 20px;
+    background-color: #d67b22;
+    color: white;
+    font-size: 15px;
+    font-weight: 600;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+.dental-root-card-button:hover {
+    background-color: #b35f18;
+}
+.dental-root-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 18px rgba(0,0,0,0.15);
+}
+
+.dental-root-card-image {
+  width: 40%;
+  height: auto;
+  object-fit: cover;
+}
+
+.dental-root-card-content {
+  padding: 1.2rem;
+  width: 60%;
+}
+
+.dental-root-card-title {
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: #3d3d3d;
+  margin-bottom: 0.5rem;
+}
+
+.dental-root-card-description {
+  font-size: 0.95rem;
+  color: #666;
+  margin-bottom: 1rem;
+}
+
+.dental-root-card-subtitle {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #444;
+  margin-bottom: 0.5rem;
+}
+
+.dental-root-card-list {
+  list-style: disc;
+  padding-left: 30px;
+  color: #d67b22;
+  margin-bottom: 1rem;
+
+}
+
+.dental-root-card-price-label {
+  font-size: 18px;
+  font-weight: 800;
+  color: #d67b22;
+  margin-right: 8px;
+}
+
+.dental-root-card-list li {
+  font-size: 0.9rem;
+  color: #555;
+  margin-bottom: 6px;
+}
+
+.dental-root-card-price {
+  display: flex;
+  align-items: center;
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: #d67b22;
+}
+
+
+
+@media (max-width: 1024px) {
+  .dental-root-cards-container {
+    justify-content: center;
+  }
+
+  .dental-root-card {
+    width: 45%;
+  }
+}
+
+@media (max-width: 768px) {
+  .dental-root-cards-container {
+    flex-direction: column;
+    gap: 1.5rem;
+  }
+
+  .dental-root-card {
+    width: 100%;
+    flex-direction: column;
+  }
+
+  .dental-root-card-image {
+    width: 100%;
+    height: 200px;
+  }
+
+  .dental-root-card-content {
+    width: 100%;
+  }
+}
+
+@media (max-width: 480px) {
+  .dental-root-title {
+    font-size: 1.6rem;
+  }
+
+  .dental-root-description {
+    font-size: 0.9rem;
+  }
+
+  .dental-root-card-title {
+    font-size: 1.1rem;
+  }
+
+  .dental-root-card-description,
+  .dental-root-card-list li {
+    font-size: 0.85rem;
+  }
+}

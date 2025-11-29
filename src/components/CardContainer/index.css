@@ -1,0 +1,119 @@
+.clinic-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+}
+
+.clinic-section {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.clinic-title {
+  font-size: 2rem;
+  color: #3d3d3d;
+  margin-bottom: 0.5rem;
+}
+
+.clinic-subtitle {
+  font-size: 1rem;
+  color: #555;
+}
+
+.card-container {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+/* Horizontal scroll for cards */
+.clinic-card-grid {
+  display: flex;
+  flex-wrap: nowrap;
+  gap: 1.5rem;
+  overflow-x: auto;
+  scroll-behavior: smooth;
+  padding-bottom: 1rem;
+}
+
+.clinic-card {
+  flex: 0 0 auto;
+  min-width: 180px;
+  background-color: #fff;
+  border-radius: 16px;
+  padding: 1.5rem;
+  text-align: center;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.clinic-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.clinic-city {
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin: 0.5rem 0 0.2rem;
+  color: #3d3d3d;
+}
+
+.clinic-count {
+  font-size: 0.95rem;
+  color: #555;
+  margin: 0;
+}
+
+/* Horizontal scroll for images */
+.clinic-images-grid {
+  display: flex;
+  flex-wrap: nowrap;
+  gap: 1.5rem;
+  overflow-x: auto;
+  scroll-behavior: smooth;
+  padding-bottom: 1rem;
+}
+
+.clinic-images-grid img {
+  flex: 0 0 auto;
+  min-width: 200px;
+  max-width: 250px;
+  border-radius: 12px;
+  object-fit: cover;
+  display: block;
+}
+
+/* Scrollbar styles */
+.clinic-card-grid::-webkit-scrollbar,
+.clinic-images-grid::-webkit-scrollbar {
+  height: 8px;
+}
+
+.clinic-card-grid::-webkit-scrollbar-thumb,
+.clinic-images-grid::-webkit-scrollbar-thumb {
+  background-color: rgba(0, 0, 0, 0.2);
+  border-radius: 4px;
+}
+
+/* Responsive adjustments */
+@media (max-width: 1024px) {
+  .clinic-card,
+  .clinic-images-grid img {
+    min-width: 160px;
+  }
+}
+
+@media (max-width: 768px) {
+  .clinic-card,
+  .clinic-images-grid img {
+    min-width: 140px;
+  }
+}
+
+@media (max-width: 480px) {
+  .clinic-card,
+  .clinic-images-grid img {
+    min-width: 120px;
+  }
+}
